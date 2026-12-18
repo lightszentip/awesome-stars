@@ -55,7 +55,7 @@
 
 ## Elixir 
 
-- [operately/operately](https://github.com/operately/operately) - Open source company operating system that brings goals, projects, and KPIs together—without chasing every update.
+- [operately/operately](https://github.com/operately/operately) - Open source company operating system that brings goals, projects, and KPIs together.
 
 ## Go 
 
